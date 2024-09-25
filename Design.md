@@ -1,8 +1,8 @@
-# Basic Room (Freely Navigable)
+## Basic Room (Freely Navigable)
 
 > Ref: https://github.com/amcgregor/sundering-rooms/issues/1
 
-## Required
+### Required
 
 * Associated Character Name
 * Project Name
@@ -13,7 +13,7 @@
 * Listen (Coloured)
 * Items (Coloured, Details; minimum 3, expandable)
 
-## Optional
+### Optional
 
 * Target Area
 * Exits
@@ -21,7 +21,7 @@
 * NPC(s) Present [builder; extant]
 
 
-## Stretch
+### Stretch
 
 * Long Description modified by day/night or seasonal cycle. (Append or replace.)
 * Single Selection (Fixed List)
@@ -30,23 +30,23 @@
 	* Light Level
 
 
-# Basic + Door Navigation
+## Basic + Door Navigation
 
 > Ref: https://github.com/amcgregor/sundering-rooms/issues/2
 
 * Inherit Basic
 * Repeatable (Multiple Doors)
 
-## Required
+### Required
 
 * Door Keyword (Default: `door`)
 
-## Doors
+### Doors
 
 * Unique Keyword
 * Long Description (Coloured)
 
-## Options
+### Options
 
 * Door Open/Close Emote (Coloured)
 * Door Lock/Unlock Emote (Coloured)
@@ -54,13 +54,13 @@
 * Lock Level 0-9 [Spinner]
 
 
-# Amenities
+## Amenities
 
 > Ref: https://github.com/amcgregor/sundering-rooms/issues/4
 
 All amenities are optional.
 
-## Booleans
+### Booleans
 
 * Board / Ledger (Exclusive)
 * Mirror
@@ -70,7 +70,7 @@ All amenities are optional.
 * Prison
 
 
-### Board / Ledger (Exclusive)
+#### Board / Ledger (Exclusive)
 
 * Character Name
 * `board` Keyword (defaulting to `board`)
@@ -78,26 +78,26 @@ All amenities are optional.
 * Long Description (providing a default; coloured)
 
 
-### Mirror
+#### Mirror
 
-#### Required
+##### Required
 
 * `mirror` Keyword (defaulting to `mirror`)
 * Short Description (providing a default)
 * Long Description (providing a default; coloured)
 
 
-### Laboratory
+#### Laboratory
 
 No additional information required.
 
 
-### Forge
+#### Forge
 
 No additional information required.
 
 
-### Personal Storage
+#### Personal Storage
 
 * Character Name
 * `chest` Keyword (defaulting to `chest`)
@@ -108,24 +108,24 @@ No additional information required.
 	* Room Description (providing a default; coloured)
 
 
-### Prison
+#### Prison
 
 Not customizable.
 
 
-# Library
+## Library
 
 > https://github.com/amcgregor/sundering-rooms/issues/3
 
-## Required
+### Required
 
 * Character Name
 
 
-# Dock
+## Dock
 
 > https://github.com/amcgregor/sundering-rooms/issues/5
 
-## Required
+### Required
 
 * Dock Name
