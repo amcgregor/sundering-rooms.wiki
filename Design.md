@@ -70,19 +70,19 @@ All amenities are optional.
 * Prison
 
 
+### Board / Ledger (Exclusive)
+
+* Character Name
+* `board` Keyword (defaulting to `board`)
+* Short Description (providing a default)
+* Long Description (providing a default; coloured)
+
+
 ### Mirror
 
 #### Required
 
 * `mirror` Keyword (defaulting to `mirror`)
-* Short Description (providing a default)
-* Long Description (providing a default; coloured)
-
-
-### Board / Ledger (Exclusive)
-
-* Character Name
-* `board` Keyword (defaulting to `board`)
 * Short Description (providing a default)
 * Long Description (providing a default; coloured)
 
